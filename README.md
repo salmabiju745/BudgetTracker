@@ -56,7 +56,7 @@ __pycache__/
 *.so
 .Python
 
-# Database (optional - remove this line if you want to include sample data)
+# Database 
 budget_tracker.db
 
 # Virtual Environment
