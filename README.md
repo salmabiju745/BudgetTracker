@@ -39,11 +39,9 @@ The app uses SQLite database (`budget_tracker.db`) to store:
 - User accounts
 - Transactions (income/expenses)
 
-## Screenshots
-[Add screenshots here]
 
 ## Author
-[Your Name]
+Umma Salma
 
 ## License
 MIT License
